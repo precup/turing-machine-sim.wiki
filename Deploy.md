@@ -1,0 +1,3 @@
+- Check that the server prefix url is correct
+- Ensure that .htaccess is restricted-access
+- Clear the database and reset
