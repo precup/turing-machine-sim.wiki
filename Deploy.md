@@ -5,3 +5,4 @@
   - Run the script in sql/setup_db.sql
   - Change psets.js to reflect the desired psets
   - This is where things start getting strange. The database needs to be populated with information about the psets/problems. To do that, copy array (and only the array) in psets.js into the string giant string in api/loadPsets.php. Next, convert the string from Javascript into JSON (add "" for all keys should be the only thing to do). Once that's complete, visit the page api/loadPsets.php for the database to load. After all of this, chmod the file so that it can't be accessed again.
+- Minify using Grunt and push the new code
